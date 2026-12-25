@@ -16,7 +16,7 @@
 	"license": "GPL-3.0-or-later",
 	"dependencies": {
 		"zigbee-herdsman": "^11.4.2",
-		"zigbee-herdsman-converters": "^26.144.0"
+		"zigbee-herdsman-converters": "^26.145.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10"
